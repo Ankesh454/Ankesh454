@@ -223,20 +223,6 @@ A full-stack application designed to coordinate blood donation requests and conn
 
 ---
 
-### 05. AI Gym Trainer — Computer Vision Application
-
-<img src="https://img.shields.io/badge/Computer%20Vision-0891B2?style=flat-square"/>
-<img src="https://img.shields.io/badge/Pose%20Estimation-7C3AED?style=flat-square"/>
-
-A computer vision application that analyzes exercise movements and provides repetition tracking and workout feedback.
-
-**Key Features**
-
-- Real-time pose estimation.
-- Body movement tracking.
-- Automatic repetition counting.
-- Exercise feedback.
-
 **Tech Stack**
 
 `Python` `Streamlit` `MediaPipe`
