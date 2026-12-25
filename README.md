@@ -1,16 +1,21 @@
- <div align="center">
 
-# 👋 Hey, I'm Ankesh Kumar
+<div align="center">
 
-### Full-Stack Developer | AI/ML Enthusiast | DSA Problem Solver
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7C3AED,100:0891B2&height=220&section=header&text=Ankesh%20Kumar&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20Engineer&descAlignY=60&descSize=18"/>
 
-Building web applications, exploring Artificial Intelligence, and solving problems through code.
+<a href="https://github.com/Ankesh454">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Generative+AI+%26+RAG+Developer;DSA+Problem+Solver;Always+Learning+%7C+Always+Building" alt="Typing SVG"/>
+</a>
 
-<p>
-  <img src="https://img.shields.io/badge/Full--Stack-Developer-7C3AED?style=for-the-badge" alt="Full Stack Developer"/>
-  <img src="https://img.shields.io/badge/AI%20%26%20ML-Enthusiast-0891B2?style=for-the-badge" alt="AI and ML"/>
-  <img src="https://img.shields.io/badge/DSA-C%2B%2B-16A34A?style=for-the-badge" alt="DSA in C++"/>
-</p>
+<br/>
+
+<img src="https://img.shields.io/badge/Full--Stack-Developer-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Generative-AI-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DSA-C%2B%2B-16A34A?style=for-the-badge"/>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Ankesh454&label=Profile%20Views&color=7C3AED&style=flat-square"/>
 
 </div>
 
@@ -18,173 +23,315 @@ Building web applications, exploring Artificial Intelligence, and solving proble
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science student interested in full-stack development, AI-powered applications, and problem-solving.
+I'm a Computer Science student passionate about building intelligent software systems that combine Full-Stack Development, Artificial Intelligence, and modern software engineering.
 
-- 🌐 Developing web applications with React, JavaScript, Node.js, and Express.js
-- 🧠 Practicing Data Structures and Algorithms using C++
-- 🤖 Exploring Machine Learning and Computer Vision with Python
-- 🗄️ Working with SQL and NoSQL databases
-- 🚀 Learning by building practical projects and improving my development skills
+- 🌐 Building full-stack applications with React, Node.js, Express.js, and FastAPI.
+- 🤖 Developing AI-powered applications using LLMs and RAG.
+- 🧠 Exploring NLP, Transformers, Deep Learning, and Computer Vision.
+- 🗄️ Working with relational, NoSQL, and vector databases.
+- 🔐 Interested in API security, authentication, and scalable architectures.
+- 💻 Strengthening Data Structures and Algorithms using C++.
+- 🚀 Learning through hands-on projects and practical implementations.
 
 ---
 
 ## 🛠️ Technical Skills
 
-### 🌐 Frontend Development
+### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react" alt="HTML CSS JavaScript React"/>
+  <img src="https://skillicons.dev/icons?i=cpp,python,js&theme=dark"/>
 </p>
 
-### ⚙️ Backend Development
+### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express.js"/>
-  <img src="https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge&logo=ejs&logoColor=black" alt="EJS"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite&theme=dark"/>
+  <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white"/>
 </p>
 
-### 🗄️ Databases
+### Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,supabase,sqlite" alt="MongoDB Supabase SQLite"/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark"/>
+  <img src="https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge&logo=ejs&logoColor=black"/>
 </p>
 
-### 🤖 AI, Machine Learning & Computer Vision
+### Databases & Vector Stores
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,opencv,sklearn" alt="Python OpenCV Scikit-learn"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-  <img src="https://img.shields.io/badge/Dlib-Face%20Recognition-0F766E?style=for-the-badge" alt="Dlib"/>
+  <img src="https://skillicons.dev/icons?i=mongodb,supabase,sqlite&theme=dark"/>
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/ChromaDB-FFCA28?style=for-the-badge&logoColor=black"/>
 </p>
 
-**Concepts:** Face Recognition, Face Embeddings, Voice Embeddings, SVM, Logistic Regression, KNN, Data Structures, Algorithms, REST APIs, and Object-Oriented Programming.
-
-### 💻 Programming & Developer Tools
+### Artificial Intelligence & Machine Learning
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,git,github,vscode" alt="C++ Git GitHub VS Code"/>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv&theme=dark"/>
 </p>
+
+<p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Dlib-0F766E?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Sentence%20Transformers-7C3AED?style=for-the-badge"/>
+</p>
+
+### Cloud, Integrations & Developer Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&theme=dark"/>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Razorpay-02042B?style=for-the-badge&logo=razorpay&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenRouter-6366F1?style=for-the-badge"/>
+</p>
+
+---
+
+## 🧠 Core Technical Knowledge
+
+| Domain | Concepts |
+| :--- | :--- |
+| Generative AI | LLMs, RAG, Transformers, Attention Mechanisms, Prompt Engineering |
+| NLP | Text Embeddings, Tokenization, Semantic Search, Vector Similarity |
+| Machine Learning | SVM, KNN, Logistic Regression, Classification |
+| Computer Vision | Face Recognition, Face Embeddings, Pose Estimation |
+| Backend Engineering | REST APIs, Middleware, MVC, Client-Server Architecture |
+| Application Security | JWT, Bcrypt, HTTP-only Cookies, Rate Limiting, Input Validation |
+| Databases | SQL, NoSQL, Vector Databases, Database Modeling |
+| Computer Science | DSA, OOP, Time and Space Complexity |
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🤖 1. AiAttendance
+### 01. ResearchPilot — AI Research Assistant
 
-An AI-powered attendance management system that uses face recognition and optional voice-based identification to simplify classroom attendance.
+<img src="https://img.shields.io/badge/Generative%20AI-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/RAG-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Full%20Stack-16A34A?style=flat-square"/>
 
-- 👨‍🎓 Student and teacher dashboards
-- 📸 Face recognition and verification
-- 🏫 Subject creation and student enrollment
-- 📊 Attendance management
+An AI-powered research assistant that enables users to interact with multiple research documents through natural language queries using Retrieval-Augmented Generation.
 
-**Tech Stack:** `Python` `Streamlit` `Dlib` `Scikit-learn` `Supabase`
+**Key Features**
 
-[**View Project on GitHub →**](https://github.com/Ankesh454/Ai-Attendance-System)
+- PDF ingestion, document chunking, and embedding generation.
+- Semantic retrieval using Qdrant Cloud.
+- Context-aware responses through LLM integration.
+- User authentication and document ownership management.
+- Cloud-based PDF storage and metadata management.
+- Modular frontend, backend, and AI service architecture.
 
----
+**Tech Stack**
 
-### 🌐 2. AI Attendance Landing Page
+`React` `Node.js` `Express.js` `FastAPI` `Python` `LangChain` `Sentence Transformers` `Qdrant` `MongoDB Atlas` `Cloudinary` `OpenRouter`
 
-A landing page for the AI attendance project, designed to present its purpose, features, and functionality through a simple web interface.
-
-**Tech Stack:** `HTML` `CSS`
-
-[**View Project on GitHub →**](https://github.com/Ankesh454/AI-Attendance-Landing-page)
-
----
-
-### 🏡 3. Airbnb Clone
-
-A web application inspired by Airbnb, built to explore full-stack development and understand how property listing platforms work.
-
-- 🏠 Property listings
-- ⚙️ Backend application logic
-- 🗄️ Database integration
-- 🌐 Dynamic web pages
-
-**Tech Stack:** `JavaScript` `Node.js` `Express.js` `MongoDB` `React`
-
-[**View Project on GitHub →**](https://github.com/Ankesh454/Airbnb-clone)
+<a href="https://github.com/Ankesh454/research-pilot">
+  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://frontend-two-pink-64.vercel.app/">
+  <img src="https://img.shields.io/badge/Live%20Demo-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
 ---
 
-### 🏋️ 4. AI Gym Trainer
+### 02. Samarpan Foundation — NGO Management Platform
 
-An AI-assisted gym coaching application that uses computer vision to track exercises, count repetitions, and provide workout feedback.
+<img src="https://img.shields.io/badge/MERN%20Stack-16A34A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Payment%20Integration-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Admin%20Dashboard-7C3AED?style=flat-square"/>
 
-**Tech Stack:** `Python` `Streamlit` `MediaPipe`
+A comprehensive full-stack platform for nonprofit operations, combining a public-facing website with a dedicated administrative dashboard.
 
-[**View Project on GitHub →**](https://github.com/Ankesh454/Ai-real-time-gym-coaching)
+**Key Features**
+
+- Razorpay donation integration and payment verification.
+- Administrative dashboard for monitoring donations and applications.
+- Volunteer registration and approval workflows.
+- Contact inquiry and status management.
+- Cloudinary-powered image and video management.
+- JWT authentication, password hashing, and protected routes.
+- Interactive donation impact calculator and CSV reporting.
+- Responsive interface with Framer Motion animations.
+
+**Tech Stack**
+
+`React` `Vite` `Tailwind CSS` `Framer Motion` `Node.js` `Express.js` `MongoDB Atlas` `Mongoose` `Razorpay` `Cloudinary` `JWT`
+
+<a href="https://github.com/Ankesh454/NGO">
+  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 ---
 
-### 🩸 5. BloodConnect
+### 03. AiAttendance — Intelligent Attendance System
 
-A blood donation coordination application designed to connect people requesting blood with potential donors.
+<img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat-square"/>
+<img src="https://img.shields.io/badge/Computer%20Vision-0891B2?style=flat-square"/>
 
-- 🩸 Blood request management
-- 🔎 Donor matching by blood group
-- 🤝 Availability-based coordination
-- 👤 User profile management
+An intelligent attendance management application using biometric recognition to simplify classroom attendance.
 
-**Tech Stack:** `React` `Node.js` `Express.js` `MongoDB`
+**Key Features**
 
-[**View Project on GitHub →**](https://github.com/Ankesh454/blood_connect)
+- Face recognition and verification.
+- Optional voice-based identification.
+- Student and teacher dashboards.
+- Subject management and student enrollment.
+- Automated attendance management.
+
+**Tech Stack**
+
+`Python` `Streamlit` `Dlib` `Scikit-learn` `Supabase`
+
+<a href="https://github.com/Ankesh454/Ai-Attendance-System">
+  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://github.com/Ankesh454/AI-Attendance-Landing-page">
+  <img src="https://img.shields.io/badge/Landing%20Page-0891B2?style=for-the-badge"/>
+</a>
 
 ---
 
-<h3>💻 More About My Coding Journey</h3>
+### 04. BloodConnect — Blood Donation Platform
 
-I regularly practice Data Structures and Algorithms to improve problem-solving skills and write efficient code.
+<img src="https://img.shields.io/badge/MERN%20Stack-16A34A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Social%20Impact-DC2626?style=flat-square"/>
 
-</td>
-</tr>
-</table>
+A full-stack application designed to coordinate blood donation requests and connect potential donors with recipients.
+
+**Key Features**
+
+- Blood donation request management.
+- Blood group-based donor matching.
+- Availability-based coordination.
+- User profile management.
+
+**Tech Stack**
+
+`React` `Node.js` `Express.js` `MongoDB`
+
+<a href="https://github.com/Ankesh454/blood_connect">
+  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+---
+
+### 05. AI Gym Trainer — Computer Vision Application
+
+<img src="https://img.shields.io/badge/Computer%20Vision-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Pose%20Estimation-7C3AED?style=flat-square"/>
+
+A computer vision application that analyzes exercise movements and provides repetition tracking and workout feedback.
+
+**Key Features**
+
+- Real-time pose estimation.
+- Body movement tracking.
+- Automatic repetition counting.
+- Exercise feedback.
+
+**Tech Stack**
+
+`Python` `Streamlit` `MediaPipe`
+
+<a href="https://github.com/Ankesh454/Ai-real-time-gym-coaching">
+  <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+---
+
+## 💻 Data Structures & Algorithms
+
+I regularly practice Data Structures and Algorithms using C++ to improve logical thinking, algorithmic efficiency, and problem-solving skills.
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/Problem%20Solving-7C3AED?style=for-the-badge"/>
+
+</div>
+
+**Topics**
+
+`Arrays` `Strings` `Binary Search` `Two Pointers` `Hashing` `Sorting` `Greedy Algorithms` `Time & Space Complexity`
+
+<a href="https://github.com/Ankesh454/DSA-Questions">
+  <img src="https://img.shields.io/badge/DSA%20Solutions-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Ankesh454&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankesh454&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Ankesh454&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-### 🧠 DSA-Questions
+## 📈 Contribution Activity
 
-A collection of C++ solutions to Data Structures and Algorithms problems, focused on logical thinking and efficient problem-solving.
-A collection of Data Structures and Algorithms problems solved using C++.
+<div align="center">
 
-**Topics:** Greedy Algorithms, Data Structures, Algorithms, and Coding Problems.
-- 💻 C++ coding practice
-- 🧩 Algorithmic problem-solving
-- 🌳 Data Structures and Algorithms
-- 🎯 Greedy algorithms and other coding problems
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ankesh454&theme=tokyo-night&hide_border=true&area=true&radius=8"/>
 
-**Technologies:** `C++` `DSA` `Algorithms`
-
-[**View Repository →**](https://github.com/Ankesh454/DSA-Questions)
+</div>
 
 ---
 
-## 🎯 What I'm Working Towards
+## 🐍 Contribution Snake
 
-- Building better full-stack applications with React and Node.js
-- Strengthening DSA and algorithmic problem-solving in C++
-- Developing practical AI and Computer Vision applications
-- Writing clean, maintainable, and reusable code
-- Continuously learning new technologies through hands-on projects
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ankesh454/Ankesh454/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ankesh454/Ankesh454/output/github-contribution-grid-snake.svg"/>
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Ankesh454/Ankesh454/output/github-contribution-grid-snake.svg"/>
+</picture>
+
+</div>
 
 ---
 
-## 🤝 Let's Connect
+## 🎯 Current Focus
+
+- Advanced Retrieval-Augmented Generation
+- LLM-powered application development
+- AI system evaluation and optimization
+- Scalable full-stack architectures
+- Backend engineering and API security
+- System design and algorithmic problem-solving
+
+---
+
+## 🤝 Connect With Me
 
 <div align="center">
 
 <a href="https://github.com/Ankesh454">
-  <img src="https://img.shields.io/badge/GitHub-Ankesh454-181717?style=for-the-badge&logo=github" alt="GitHub Profile"/>
+  <img src="https://img.shields.io/badge/GitHub-Ankesh454-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-**Thanks for visiting my profile!**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Learn.+Build.+Optimize.+Repeat.;Thanks+for+visiting+my+profile!" />
 
-*Always Learning · Always Building · Always Improving* 🚀
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:7C3AED,100:0F172A&height=120&section=footer"/>
 
 </div>
